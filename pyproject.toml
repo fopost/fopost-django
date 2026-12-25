@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "fopost-django"
-version = "0.2.0"
+version = "0.3.0"
 description = "Official Django integration for the FoPost API. Schedule and publish to +30 social platforms from your Django project."
 readme = "README.md"
 license = "MIT"
@@ -38,7 +38,7 @@ classifiers = [
   "Topic :: Internet :: WWW/HTTP",
   "Typing :: Typed",
 ]
-dependencies = ["fopost>=0.3,<1.0", "django>=4.2"]
+dependencies = ["fopost>=0.4,<0.5", "django>=4.2"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "pytest-django>=4.8", "ruff>=0.6"]
